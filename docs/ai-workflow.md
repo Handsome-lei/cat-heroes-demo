@@ -38,6 +38,7 @@
 | 总耗时与环节 | [evidence/time-log.md](evidence/time-log.md) | 持续记录中 |
 | 离线模拟器与 Bot | `src/game/simulate.ts`、`tests/simulation.test.ts`、`scripts/simulate.ts` | 已建立并通过测试；`npm run simulate` 可重跑 |
 | 公网在线地址 | <https://9b1csgj2zs.brewpage.app/> | 2026-12-17 用 `dist/` 发布；HTTPS、无密码、匿名 30 天；公网桌面整局试玩与手机视口检查通过 |
+| 源码仓库 | <https://github.com/Handsome-lei/cat-heroes-demo> | 2026-12-18 创建公开仓库；首 commit d0710bc 推送 72 个源码/文档文件 |
 | 20 局模拟与调参报告（v0.9） | [simulation-report.md](simulation-report.md) | 已写入护盾跨回合保留、`shield-saver`、v0.9 20 局逐局记录与六策略对比 |
 | 模拟原始数据（v0.9） | [simulation-results.json](simulation-results.json) | 已生成 v0.9 balanced Bot 的 20 局明细与 1000 局汇总 |
 | v0.8 归档 | [simulation-report-v0.8.md](simulation-report-v0.8.md)、[simulation-results-v0.8.json](simulation-results-v0.8.json) | 记录“护盾每回合清除、治疗选猫修复”的上一版本 |

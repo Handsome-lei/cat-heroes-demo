@@ -187,7 +187,8 @@ v0.9 的 `balanced` Bot 正式 20 局（种子 1–20）：**65.0%（13/20）胜
 | 平衡模拟与规则迭代（v0.2–v0.8） | 83 分钟（1.38h） | DeepSeek Harness、tsx、Vitest、Playwright |
 | v0.9 护盾跨回合保留与留盾 Bot | 18 分钟（0.30h） | DeepSeek Harness、Vitest、tsx、Playwright、BrewPage |
 | 交付整理、公网部署、录屏与验收 | 44 分钟（0.73h） | DeepSeek Harness、Playwright、ffmpeg、BrewPage |
-| **合计** | **184 分钟（3.07h）** | 分环节明细分见 [docs/evidence/time-log.md](docs/evidence/time-log.md) |
+| GitHub 源码仓库发布（授权、建仓、首 commit 推送） | 10 分钟（0.17h） | GitHub OAuth Device Flow、Git、PowerShell |
+| **合计** | **194 分钟（3.23h）** | 分环节明细分见 [docs/evidence/time-log.md](docs/evidence/time-log.md) |
 
 ## 7. 素材来源与授权
 

@@ -23,7 +23,9 @@
 
 | v0.9 护盾跨回合保留与会留盾 Bot | 2026-12-18 12:37 | 2026-12-18 12:55 | 18 分钟（0.30h） | DeepSeek Harness；Vitest；tsx；Playwright；PowerShell；BrewPage 更新 | 移除每回合开始清空护盾；新增 `shield-saver` Bot（shield 权重 1，给承受当前 Boss 意图后的剩余护盾计分）及模拟器测试；原五个 Bot 胜率与 v0.8 完全相同；`shield-saver` 20 局 60.0%、1000 局 48.8%，716/1000 个种子出现过带盾进入新回合，28 次超时；权重 0.1–2.0 扫描最高约 51.5%；71 项测试通过；更新规则、报告、README、截图、视频并重新发布 v0.9 到原公网地址 |
 
-**当前累计**：约 184 分钟（3.07h），已包含规则迭代、测试、模拟、交付整理、公网部署、录屏与验收。真实手机 4G/Safari 真机手工复测的时间未计入；提交前请由候选人补充。
+| GitHub 公开源码仓库发布 | 2026-12-18 13:04 | 2026-12-18 13:14 | 10 分钟（0.17h） | GitHub OAuth Device Flow；Git；PowerShell | 在 Edge 已登录的 Handsome-lei 账号内授权 GitHub CLI，创建公开仓库 cat-heroes-demo；提交 72 个源码/文档文件并推送 main；验证公网可访问与远端 SHA；未提交 node_modules、dist、交付 ZIP、需求原件或 token |
+
+**当前累计**：约 194 分钟（3.23h），已包含规则迭代、测试、模拟、交付整理、公网部署、录屏、验收与 GitHub 发布。真实手机 4G/Safari 真机手工复测的时间未计入；提交前请由候选人补充。
 
 ## 说明
 
