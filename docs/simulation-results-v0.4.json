@@ -1,0 +1,903 @@
+{
+  "bot": {
+    "name": "balanced",
+    "weights": {
+      "damage": 1,
+      "health": 1,
+      "burn": 0.75,
+      "deathPenalty": 35
+    },
+    "holdCatGodUntilBurn": true,
+    "finalRoundOnlyDamage": true
+  },
+  "official": {
+    "seedRange": [
+      1,
+      20
+    ],
+    "botName": "balanced",
+    "games": 20,
+    "wins": 12,
+    "losses": 8,
+    "winRate": 0.6,
+    "timeouts": 0,
+    "partyWipes": 8,
+    "averageRounds": 8.8,
+    "averageRemainingHp": 20.5,
+    "averageBossHp": 12.8,
+    "averageDamageDealt": 247.2,
+    "averageDamageTaken": 196.2,
+    "cardPlays": {
+      "claw": 69,
+      "tailGuard": 51,
+      "flameClaw": 80,
+      "windBlade": 33,
+      "waterVeil": 32,
+      "heal": 37,
+      "catGod": 34,
+      "waterBomb": 38
+    },
+    "cardDamage": {
+      "claw": 710,
+      "tailGuard": 0,
+      "flameClaw": 1776,
+      "windBlade": 297,
+      "waterVeil": 0,
+      "heal": 0,
+      "catGod": 1503,
+      "waterBomb": 277
+    },
+    "topCards": [
+      {
+        "cardId": "flameClaw",
+        "name": "火焰爪",
+        "plays": 80,
+        "share": 0.21390374331550802,
+        "damage": 1776,
+        "damageShare": 0.3892176199868508
+      },
+      {
+        "cardId": "claw",
+        "name": "爪击",
+        "plays": 69,
+        "share": 0.18449197860962566,
+        "damage": 710,
+        "damageShare": 0.15559938636861714
+      },
+      {
+        "cardId": "tailGuard",
+        "name": "铁尾防御",
+        "plays": 51,
+        "share": 0.13636363636363635,
+        "damage": 0,
+        "damageShare": 0
+      }
+    ],
+    "results": [
+      {
+        "seed": 1,
+        "status": "defeat",
+        "endReason": "party-wiped",
+        "rounds": 9,
+        "bossHp": 28,
+        "remainingHp": 0,
+        "totalMaxHp": 200,
+        "heroHp": {
+          "orange": 0,
+          "black": 0,
+          "white": 0
+        },
+        "damageDealt": 232,
+        "damageTaken": 216,
+        "healingDone": 16,
+        "shieldAbsorbed": 42,
+        "cardPlays": {
+          "claw": 5,
+          "tailGuard": 3,
+          "flameClaw": 4,
+          "windBlade": 1,
+          "waterVeil": 2,
+          "heal": 2,
+          "catGod": 1,
+          "waterBomb": 2
+        },
+        "cardDamage": {
+          "claw": 50,
+          "tailGuard": 0,
+          "flameClaw": 88,
+          "windBlade": 8,
+          "waterVeil": 0,
+          "heal": 0,
+          "catGod": 47,
+          "waterBomb": 18
+        }
+      },
+      {
+        "seed": 2,
+        "status": "defeat",
+        "endReason": "party-wiped",
+        "rounds": 9,
+        "bossHp": 53,
+        "remainingHp": 0,
+        "totalMaxHp": 200,
+        "heroHp": {
+          "orange": 0,
+          "black": 0,
+          "white": 0
+        },
+        "damageDealt": 207,
+        "damageTaken": 220,
+        "healingDone": 20,
+        "shieldAbsorbed": 42,
+        "cardPlays": {
+          "claw": 4,
+          "tailGuard": 3,
+          "flameClaw": 3,
+          "windBlade": 2,
+          "waterVeil": 2,
+          "heal": 2,
+          "catGod": 1,
+          "waterBomb": 3
+        },
+        "cardDamage": {
+          "claw": 40,
+          "tailGuard": 0,
+          "flameClaw": 67,
+          "windBlade": 21,
+          "waterVeil": 0,
+          "heal": 0,
+          "catGod": 44,
+          "waterBomb": 17
+        }
+      },
+      {
+        "seed": 3,
+        "status": "victory",
+        "endReason": "boss-defeated",
+        "rounds": 8,
+        "bossHp": 0,
+        "remainingHp": 44,
+        "totalMaxHp": 200,
+        "heroHp": {
+          "orange": 0,
+          "black": 0,
+          "white": 44
+        },
+        "damageDealt": 260,
+        "damageTaken": 156,
+        "healingDone": 0,
+        "shieldAbsorbed": 32,
+        "cardPlays": {
+          "claw": 3,
+          "tailGuard": 2,
+          "flameClaw": 4,
+          "windBlade": 2,
+          "waterVeil": 2,
+          "heal": 0,
+          "catGod": 2,
+          "waterBomb": 2
+        },
+        "cardDamage": {
+          "claw": 33,
+          "tailGuard": 0,
+          "flameClaw": 75,
+          "windBlade": 19,
+          "waterVeil": 0,
+          "heal": 0,
+          "catGod": 97,
+          "waterBomb": 21
+        }
+      },
+      {
+        "seed": 4,
+        "status": "defeat",
+        "endReason": "party-wiped",
+        "rounds": 9,
+        "bossHp": 9,
+        "remainingHp": 0,
+        "totalMaxHp": 200,
+        "heroHp": {
+          "orange": 0,
+          "black": 0,
+          "white": 0
+        },
+        "damageDealt": 251,
+        "damageTaken": 220,
+        "healingDone": 20,
+        "shieldAbsorbed": 32,
+        "cardPlays": {
+          "claw": 3,
+          "tailGuard": 2,
+          "flameClaw": 4,
+          "windBlade": 1,
+          "waterVeil": 2,
+          "heal": 2,
+          "catGod": 2,
+          "waterBomb": 2
+        },
+        "cardDamage": {
+          "claw": 30,
+          "tailGuard": 0,
+          "flameClaw": 90,
+          "windBlade": 8,
+          "waterVeil": 0,
+          "heal": 0,
+          "catGod": 92,
+          "waterBomb": 13
+        }
+      },
+      {
+        "seed": 5,
+        "status": "defeat",
+        "endReason": "party-wiped",
+        "rounds": 9,
+        "bossHp": 39,
+        "remainingHp": 0,
+        "totalMaxHp": 200,
+        "heroHp": {
+          "orange": 0,
+          "black": 0,
+          "white": 0
+        },
+        "damageDealt": 221,
+        "damageTaken": 240,
+        "healingDone": 40,
+        "shieldAbsorbed": 26,
+        "cardPlays": {
+          "claw": 4,
+          "tailGuard": 2,
+          "flameClaw": 4,
+          "windBlade": 2,
+          "waterVeil": 1,
+          "heal": 4,
+          "catGod": 1,
+          "waterBomb": 2
+        },
+        "cardDamage": {
+          "claw": 40,
+          "tailGuard": 0,
+          "flameClaw": 91,
+          "windBlade": 16,
+          "waterVeil": 0,
+          "heal": 0,
+          "catGod": 45,
+          "waterBomb": 8
+        }
+      },
+      {
+        "seed": 6,
+        "status": "victory",
+        "endReason": "boss-defeated",
+        "rounds": 8,
+        "bossHp": 0,
+        "remainingHp": 54,
+        "totalMaxHp": 200,
+        "heroHp": {
+          "orange": 0,
+          "black": 0,
+          "white": 54
+        },
+        "damageDealt": 260,
+        "damageTaken": 146,
+        "healingDone": 0,
+        "shieldAbsorbed": 42,
+        "cardPlays": {
+          "claw": 3,
+          "tailGuard": 3,
+          "flameClaw": 4,
+          "windBlade": 2,
+          "waterVeil": 2,
+          "heal": 0,
+          "catGod": 2,
+          "waterBomb": 2
+        },
+        "cardDamage": {
+          "claw": 33,
+          "tailGuard": 0,
+          "flameClaw": 84,
+          "windBlade": 16,
+          "waterVeil": 0,
+          "heal": 0,
+          "catGod": 96,
+          "waterBomb": 13
+        }
+      },
+      {
+        "seed": 7,
+        "status": "victory",
+        "endReason": "boss-defeated",
+        "rounds": 9,
+        "bossHp": 0,
+        "remainingHp": 30,
+        "totalMaxHp": 200,
+        "heroHp": {
+          "orange": 0,
+          "black": 0,
+          "white": 30
+        },
+        "damageDealt": 260,
+        "damageTaken": 200,
+        "healingDone": 30,
+        "shieldAbsorbed": 16,
+        "cardPlays": {
+          "claw": 2,
+          "tailGuard": 1,
+          "flameClaw": 4,
+          "windBlade": 1,
+          "waterVeil": 1,
+          "heal": 3,
+          "catGod": 3,
+          "waterBomb": 2
+        },
+        "cardDamage": {
+          "claw": 20,
+          "tailGuard": 0,
+          "flameClaw": 89,
+          "windBlade": 8,
+          "waterVeil": 0,
+          "heal": 0,
+          "catGod": 104,
+          "waterBomb": 18
+        }
+      },
+      {
+        "seed": 8,
+        "status": "victory",
+        "endReason": "boss-defeated",
+        "rounds": 9,
+        "bossHp": 0,
+        "remainingHp": 48,
+        "totalMaxHp": 200,
+        "heroHp": {
+          "orange": 0,
+          "black": 0,
+          "white": 48
+        },
+        "damageDealt": 260,
+        "damageTaken": 172,
+        "healingDone": 20,
+        "shieldAbsorbed": 26,
+        "cardPlays": {
+          "claw": 2,
+          "tailGuard": 2,
+          "flameClaw": 5,
+          "windBlade": 1,
+          "waterVeil": 1,
+          "heal": 2,
+          "catGod": 2,
+          "waterBomb": 1
+        },
+        "cardDamage": {
+          "claw": 20,
+          "tailGuard": 0,
+          "flameClaw": 108,
+          "windBlade": 8,
+          "waterVeil": 0,
+          "heal": 0,
+          "catGod": 94,
+          "waterBomb": 9
+        }
+      },
+      {
+        "seed": 9,
+        "status": "victory",
+        "endReason": "boss-defeated",
+        "rounds": 9,
+        "bossHp": 0,
+        "remainingHp": 34,
+        "totalMaxHp": 200,
+        "heroHp": {
+          "orange": 34,
+          "black": 0,
+          "white": 0
+        },
+        "damageDealt": 260,
+        "damageTaken": 186,
+        "healingDone": 20,
+        "shieldAbsorbed": 36,
+        "cardPlays": {
+          "claw": 4,
+          "tailGuard": 3,
+          "flameClaw": 4,
+          "windBlade": 1,
+          "waterVeil": 1,
+          "heal": 2,
+          "catGod": 2,
+          "waterBomb": 2
+        },
+        "cardDamage": {
+          "claw": 40,
+          "tailGuard": 0,
+          "flameClaw": 92,
+          "windBlade": 8,
+          "waterVeil": 0,
+          "heal": 0,
+          "catGod": 89,
+          "waterBomb": 13
+        }
+      },
+      {
+        "seed": 10,
+        "status": "victory",
+        "endReason": "boss-defeated",
+        "rounds": 9,
+        "bossHp": 0,
+        "remainingHp": 30,
+        "totalMaxHp": 200,
+        "heroHp": {
+          "orange": 0,
+          "black": 0,
+          "white": 30
+        },
+        "damageDealt": 260,
+        "damageTaken": 190,
+        "healingDone": 20,
+        "shieldAbsorbed": 22,
+        "cardPlays": {
+          "claw": 3,
+          "tailGuard": 1,
+          "flameClaw": 5,
+          "windBlade": 1,
+          "waterVeil": 2,
+          "heal": 2,
+          "catGod": 2,
+          "waterBomb": 1
+        },
+        "cardDamage": {
+          "claw": 26,
+          "tailGuard": 0,
+          "flameClaw": 111,
+          "windBlade": 8,
+          "waterVeil": 0,
+          "heal": 0,
+          "catGod": 93,
+          "waterBomb": 4
+        }
+      },
+      {
+        "seed": 11,
+        "status": "victory",
+        "endReason": "boss-defeated",
+        "rounds": 9,
+        "bossHp": 0,
+        "remainingHp": 30,
+        "totalMaxHp": 200,
+        "heroHp": {
+          "orange": 0,
+          "black": 0,
+          "white": 30
+        },
+        "damageDealt": 260,
+        "damageTaken": 186,
+        "healingDone": 16,
+        "shieldAbsorbed": 32,
+        "cardPlays": {
+          "claw": 3,
+          "tailGuard": 2,
+          "flameClaw": 4,
+          "windBlade": 1,
+          "waterVeil": 2,
+          "heal": 2,
+          "catGod": 2,
+          "waterBomb": 2
+        },
+        "cardDamage": {
+          "claw": 30,
+          "tailGuard": 0,
+          "flameClaw": 93,
+          "windBlade": 8,
+          "waterVeil": 0,
+          "heal": 0,
+          "catGod": 92,
+          "waterBomb": 13
+        }
+      },
+      {
+        "seed": 12,
+        "status": "victory",
+        "endReason": "boss-defeated",
+        "rounds": 9,
+        "bossHp": 0,
+        "remainingHp": 30,
+        "totalMaxHp": 200,
+        "heroHp": {
+          "orange": 0,
+          "black": 0,
+          "white": 30
+        },
+        "damageDealt": 260,
+        "damageTaken": 186,
+        "healingDone": 16,
+        "shieldAbsorbed": 42,
+        "cardPlays": {
+          "claw": 3,
+          "tailGuard": 3,
+          "flameClaw": 4,
+          "windBlade": 2,
+          "waterVeil": 2,
+          "heal": 2,
+          "catGod": 2,
+          "waterBomb": 2
+        },
+        "cardDamage": {
+          "claw": 33,
+          "tailGuard": 0,
+          "flameClaw": 87,
+          "windBlade": 19,
+          "waterVeil": 0,
+          "heal": 0,
+          "catGod": 90,
+          "waterBomb": 13
+        }
+      },
+      {
+        "seed": 13,
+        "status": "defeat",
+        "endReason": "party-wiped",
+        "rounds": 9,
+        "bossHp": 49,
+        "remainingHp": 0,
+        "totalMaxHp": 200,
+        "heroHp": {
+          "orange": 0,
+          "black": 0,
+          "white": 0
+        },
+        "damageDealt": 211,
+        "damageTaken": 216,
+        "healingDone": 16,
+        "shieldAbsorbed": 42,
+        "cardPlays": {
+          "claw": 5,
+          "tailGuard": 3,
+          "flameClaw": 3,
+          "windBlade": 2,
+          "waterVeil": 2,
+          "heal": 2,
+          "catGod": 1,
+          "waterBomb": 2
+        },
+        "cardDamage": {
+          "claw": 50,
+          "tailGuard": 0,
+          "flameClaw": 67,
+          "windBlade": 21,
+          "waterVeil": 0,
+          "heal": 0,
+          "catGod": 45,
+          "waterBomb": 13
+        }
+      },
+      {
+        "seed": 14,
+        "status": "victory",
+        "endReason": "boss-defeated",
+        "rounds": 8,
+        "bossHp": 0,
+        "remainingHp": 38,
+        "totalMaxHp": 200,
+        "heroHp": {
+          "orange": 0,
+          "black": 0,
+          "white": 38
+        },
+        "damageDealt": 260,
+        "damageTaken": 172,
+        "healingDone": 10,
+        "shieldAbsorbed": 36,
+        "cardPlays": {
+          "claw": 4,
+          "tailGuard": 3,
+          "flameClaw": 4,
+          "windBlade": 2,
+          "waterVeil": 1,
+          "heal": 1,
+          "catGod": 2,
+          "waterBomb": 2
+        },
+        "cardDamage": {
+          "claw": 51,
+          "tailGuard": 0,
+          "flameClaw": 92,
+          "windBlade": 19,
+          "waterVeil": 0,
+          "heal": 0,
+          "catGod": 61,
+          "waterBomb": 16
+        }
+      },
+      {
+        "seed": 15,
+        "status": "victory",
+        "endReason": "boss-defeated",
+        "rounds": 8,
+        "bossHp": 0,
+        "remainingHp": 34,
+        "totalMaxHp": 200,
+        "heroHp": {
+          "orange": 0,
+          "black": 0,
+          "white": 34
+        },
+        "damageDealt": 260,
+        "damageTaken": 182,
+        "healingDone": 16,
+        "shieldAbsorbed": 32,
+        "cardPlays": {
+          "claw": 2,
+          "tailGuard": 2,
+          "flameClaw": 4,
+          "windBlade": 2,
+          "waterVeil": 2,
+          "heal": 2,
+          "catGod": 2,
+          "waterBomb": 2
+        },
+        "cardDamage": {
+          "claw": 20,
+          "tailGuard": 0,
+          "flameClaw": 92,
+          "windBlade": 19,
+          "waterVeil": 0,
+          "heal": 0,
+          "catGod": 90,
+          "waterBomb": 21
+        }
+      },
+      {
+        "seed": 16,
+        "status": "defeat",
+        "endReason": "party-wiped",
+        "rounds": 9,
+        "bossHp": 44,
+        "remainingHp": 0,
+        "totalMaxHp": 200,
+        "heroHp": {
+          "orange": 0,
+          "black": 0,
+          "white": 0
+        },
+        "damageDealt": 216,
+        "damageTaken": 210,
+        "healingDone": 10,
+        "shieldAbsorbed": 52,
+        "cardPlays": {
+          "claw": 4,
+          "tailGuard": 4,
+          "flameClaw": 4,
+          "windBlade": 2,
+          "waterVeil": 2,
+          "heal": 1,
+          "catGod": 1,
+          "waterBomb": 2
+        },
+        "cardDamage": {
+          "claw": 40,
+          "tailGuard": 0,
+          "flameClaw": 88,
+          "windBlade": 16,
+          "waterVeil": 0,
+          "heal": 0,
+          "catGod": 46,
+          "waterBomb": 8
+        }
+      },
+      {
+        "seed": 17,
+        "status": "defeat",
+        "endReason": "party-wiped",
+        "rounds": 9,
+        "bossHp": 14,
+        "remainingHp": 0,
+        "totalMaxHp": 200,
+        "heroHp": {
+          "orange": 0,
+          "black": 0,
+          "white": 0
+        },
+        "damageDealt": 246,
+        "damageTaken": 220,
+        "healingDone": 20,
+        "shieldAbsorbed": 46,
+        "cardPlays": {
+          "claw": 5,
+          "tailGuard": 4,
+          "flameClaw": 4,
+          "windBlade": 2,
+          "waterVeil": 1,
+          "heal": 2,
+          "catGod": 1,
+          "waterBomb": 2
+        },
+        "cardDamage": {
+          "claw": 50,
+          "tailGuard": 0,
+          "flameClaw": 87,
+          "windBlade": 26,
+          "waterVeil": 0,
+          "heal": 0,
+          "catGod": 47,
+          "waterBomb": 18
+        }
+      },
+      {
+        "seed": 18,
+        "status": "defeat",
+        "endReason": "party-wiped",
+        "rounds": 9,
+        "bossHp": 20,
+        "remainingHp": 0,
+        "totalMaxHp": 200,
+        "heroHp": {
+          "orange": 0,
+          "black": 0,
+          "white": 0
+        },
+        "damageDealt": 240,
+        "damageTaken": 216,
+        "healingDone": 16,
+        "shieldAbsorbed": 42,
+        "cardPlays": {
+          "claw": 4,
+          "tailGuard": 3,
+          "flameClaw": 4,
+          "windBlade": 2,
+          "waterVeil": 2,
+          "heal": 2,
+          "catGod": 1,
+          "waterBomb": 2
+        },
+        "cardDamage": {
+          "claw": 43,
+          "tailGuard": 0,
+          "flameClaw": 93,
+          "windBlade": 16,
+          "waterVeil": 0,
+          "heal": 0,
+          "catGod": 46,
+          "waterBomb": 21
+        }
+      },
+      {
+        "seed": 19,
+        "status": "victory",
+        "endReason": "boss-defeated",
+        "rounds": 9,
+        "bossHp": 0,
+        "remainingHp": 24,
+        "totalMaxHp": 200,
+        "heroHp": {
+          "orange": 0,
+          "black": 0,
+          "white": 24
+        },
+        "damageDealt": 260,
+        "damageTaken": 188,
+        "healingDone": 12,
+        "shieldAbsorbed": 36,
+        "cardPlays": {
+          "claw": 3,
+          "tailGuard": 3,
+          "flameClaw": 4,
+          "windBlade": 2,
+          "waterVeil": 1,
+          "heal": 2,
+          "catGod": 2,
+          "waterBomb": 2
+        },
+        "cardDamage": {
+          "claw": 33,
+          "tailGuard": 0,
+          "flameClaw": 90,
+          "windBlade": 14,
+          "waterVeil": 0,
+          "heal": 0,
+          "catGod": 94,
+          "waterBomb": 11
+        }
+      },
+      {
+        "seed": 20,
+        "status": "victory",
+        "endReason": "boss-defeated",
+        "rounds": 9,
+        "bossHp": 0,
+        "remainingHp": 14,
+        "totalMaxHp": 200,
+        "heroHp": {
+          "orange": 0,
+          "black": 0,
+          "white": 14
+        },
+        "damageDealt": 260,
+        "damageTaken": 202,
+        "healingDone": 16,
+        "shieldAbsorbed": 26,
+        "cardPlays": {
+          "claw": 3,
+          "tailGuard": 2,
+          "flameClaw": 4,
+          "windBlade": 2,
+          "waterVeil": 1,
+          "heal": 2,
+          "catGod": 2,
+          "waterBomb": 1
+        },
+        "cardDamage": {
+          "claw": 28,
+          "tailGuard": 0,
+          "flameClaw": 92,
+          "windBlade": 19,
+          "waterVeil": 0,
+          "heal": 0,
+          "catGod": 91,
+          "waterBomb": 9
+        }
+      }
+    ]
+  },
+  "validation": {
+    "seedRange": [
+      1,
+      1000
+    ],
+    "botName": "balanced",
+    "games": 1000,
+    "wins": 538,
+    "losses": 462,
+    "winRate": 0.538,
+    "timeouts": 0,
+    "partyWipes": 462,
+    "averageRounds": 8.854,
+    "averageRemainingHp": 18.676,
+    "averageBossHp": 12.575,
+    "averageDamageDealt": 247.425,
+    "averageDamageTaken": 201.428,
+    "cardPlays": {
+      "claw": 3495,
+      "tailGuard": 2544,
+      "flameClaw": 3890,
+      "windBlade": 1521,
+      "waterVeil": 1649,
+      "heal": 2142,
+      "catGod": 1713,
+      "waterBomb": 1910
+    },
+    "cardDamage": {
+      "claw": 36145,
+      "tailGuard": 0,
+      "flameClaw": 87562,
+      "windBlade": 13566,
+      "waterVeil": 0,
+      "heal": 0,
+      "catGod": 77526,
+      "waterBomb": 13266
+    },
+    "topCards": [
+      {
+        "cardId": "flameClaw",
+        "name": "火焰爪",
+        "plays": 3890,
+        "share": 0.20621289228159456,
+        "damage": 87562,
+        "damageShare": 0.3839344046653366
+      },
+      {
+        "cardId": "claw",
+        "name": "爪击",
+        "plays": 3495,
+        "share": 0.1852735368956743,
+        "damage": 36145,
+        "damageShare": 0.15848551947909587
+      },
+      {
+        "cardId": "tailGuard",
+        "name": "铁尾防御",
+        "plays": 2544,
+        "share": 0.13486005089058525,
+        "damage": 0,
+        "damageShare": 0
+      }
+    ]
+  }
+}

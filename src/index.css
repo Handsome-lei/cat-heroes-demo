@@ -1,0 +1,126 @@
+:root {
+  color-scheme: dark;
+  font-family:
+    'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC',
+    system-ui, sans-serif;
+  color: #eef2ff;
+  background: #070c19;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+
+  --bg-deep: #070c19;
+  --bg-panel: #0d1630;
+  --ink: #eef2ff;
+  --muted: #a8b3d0;
+  --muted-2: #7c89a8;
+  --line: rgba(163, 181, 255, 0.14);
+  --line-strong: rgba(181, 199, 255, 0.24);
+  --gold: #f6c96b;
+  --gold-strong: #ffd98a;
+  --violet: #a9b4ff;
+  --fire: #ff8a64;
+  --wind: #60dfc7;
+  --water: #72b8ff;
+  --nature: #94df87;
+  --physical: #cdbdff;
+  --danger: #ff7f77;
+  --shield: #79ceff;
+  --heal: #8fe6a4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  height: 100%;
+  background: var(--bg-deep);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  height: 100%;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 76% 10%, rgba(105, 131, 255, 0.18), transparent 30%),
+    radial-gradient(circle at 8% 88%, rgba(246, 201, 107, 0.09), transparent 28%),
+    linear-gradient(155deg, #080e1e 0%, #0a1023 53%, #080d1b 100%);
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+#root {
+  height: 100%;
+}
+
+h1,
+h2,
+p,
+dl,
+dd,
+dt,
+ol {
+  margin: 0;
+}
+
+ol {
+  padding: 0;
+  list-style: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  appearance: none;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+button:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+::selection {
+  color: #16101e;
+  background: var(--gold);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(153, 172, 236, 0.35) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+*::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: rgba(153, 172, 236, 0.3);
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
